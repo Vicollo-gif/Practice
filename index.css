@@ -1,0 +1,354 @@
+*{
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+header{
+  height: 70px;
+  background: skyblue;
+}
+.sidenav{
+  float: right;
+  display: flex;
+  min-height: 90px;
+  align-items: center;
+}
+.sidenav a{
+  margin-left: 10px;
+  color: black;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 12px 20px;
+  margin-top: 20px;
+  margin-bottom: 50px;
+  border-radius: 4px;
+  transition: 0.25s linear;
+}
+.sidenav a:hover{
+  background-color: wheat;
+  color:red;
+  transform: scale(1.1);
+}
+.closebtn{
+  display: none;
+}
+.not{
+  display: none;
+}
+.do{
+  display: none;
+}
+#brand img{
+  width: auto;
+  height: 68px;
+  float: left;
+}
+.headerhome{
+  min-height: 100vh;
+  width: 100%;
+  background-position: center;
+  background-image: linear-gradient( rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(niyi-project.jpg);
+  position: relative;
+  background-size: cover;
+}
+.cta{
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(images/contact.jpg);
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  padding: 100px 0;
+  background-color: skyblue;
+}
+.cta h3{
+  color: skyblue;
+  font-size: 5vmin;
+  
+}
+.cta p{
+  color: #fff;
+  margin-bottom: 40px;
+  padding: 0;
+  font-size: 4vmin;
+}
+.hero-btn{
+  border-radius: 20px;
+  border: 0;
+  background: yellow;
+  color: red;
+  padding: 12px 50px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.hero-btn:hover{
+  background-color: white;
+}
+.footer{
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+  background-color: skyblue;
+  background-size: cover;
+  min-height: 20vh;
+}
+.word2{
+  width: 90%;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+  font-size: 18px;
+}
+.word2 h4{
+  font-size: 24px;
+}
+.text-box{
+  width: 90%;
+  position: absolute;
+  color: skyblue;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+}
+.text-box h1{
+  font-size: 62px;
+}
+.text-box P{
+  margin: 10px 0 40px;
+  font-size: 20px;
+}
+.services{
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+  background-color: skyblue;
+  background-size: cover;
+  min-height: 100vh;
+
+}
+
+.services-col{
+  flex-basis: 31%;
+  border-radius: 10px;
+  margin-bottom: 5%;
+  position: relative;
+  display: inline-block;
+  flex: 1;
+  justify-content: space-between;
+}
+.services-col img{
+  border-radius: 10px;
+  height: 300px;
+  width: 497px;
+}
+
+.about{
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+  background-color: skyblue;
+  background-size: cover;
+  min-height: 100vh;
+}
+.about-col{
+  flex-basis: 31%;
+  border-radius: 10px;
+  margin-bottom: 5%;
+  position: relative;
+  display: inline-block;
+  flex: 1;
+  justify-content: space-between;
+}
+.about-col img{
+  border-radius: 10px;
+  height: 300px;
+  width: 632px;
+  display: inline-block;
+}
+@media screen and (max-width:925px){
+  .bag{
+    height: 50vh;
+  }
+  
+  .bag h1{
+    text-align: center;
+    background-color: skyblue;
+  }
+  .footer{
+    width: 100%;
+    text-align: center;
+    background-color: skyblue;
+    background-size: cover;
+    min-height: 7.5vh;
+  }
+  .word2{
+    position: absolute;
+    left: 50%;
+    text-align: center;
+  }
+  .word2 h4{
+    font-size: 24px;
+  }
+  .headerhome{
+    background-image: linear-gradient( rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(niyi-project.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 60vh;
+  }
+  .cta{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(images/contact.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    padding: 0;
+    margin: 0
+  }
+  .about{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+    background-color: skyblue;
+    background-size: cover;
+    min-height: 100vh;
+  }
+.about-col{
+    flex-basis: 31%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    position: relative;
+    display: inline-block;
+    flex: 1;
+    justify-content: space-between;
+  }
+.about-col img{
+    border-radius: 10px;
+    height: 200px;
+    width: 400px;
+    display: inline-block;
+  }
+  /*background-attachment: fixed; for full background*/
+  .cta h3{
+    color: skyblue;
+    font-size: 19;
+      
+  }
+  .cta p{
+    color: #fff;
+    margin-bottom: 40px;
+    padding: 0;
+    font-size: 17px;
+  }
+  .hero-btn{
+    border-radius: 20px;
+    border: 0;
+    background: yellow;
+    color: red;
+    padding: 5px 5px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+  }
+  .hero-btn:hover{
+    background-color: white;
+  }
+  .word2 h4{
+    font-size: 20px;
+  }
+  .footer{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+    background-color: skyblue;
+    background-size: cover;
+    min-height: 15vh;
+  }
+  .services-col img{
+    border-radius: 10px;
+    height: 200px;
+    width: 400px;
+  }
+  .text-box h1{
+    font-size: 32px;
+  }
+  .text-box P{
+    margin: 10px 0 40px;
+    font-size: 20px;
+  }
+  #brand img{
+    width: auto;
+    height: 68px;
+    float: left;
+  }
+  .not{
+    display: block;
+  }
+  body {
+    font-family: "Lato", sans-serif;
+  }
+  
+  .sidenav {
+    display: none;
+    height: 100%;
+    width: 250px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    background-color: skyblue;
+    overflow-x: hidden;
+    padding-top: 60px;
+  }
+  
+  .sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    color: #818181;
+    font-size: 20px;
+    padding: 5px 20px;
+    margin-top: 2px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+    display: block;
+  }
+  
+  .sidenav a:hover {
+    background-color: wheat;
+    color: red;
+  }
+  
+  .sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 36px;
+    margin-left: 50px;
+  }
+  .text-box h1{
+    font-size: 26px;
+  }
+  .text-box p{
+    font-size: 16px;
+  }
+
+}
+#brand2 img{
+  width: auto;
+  height: 68px;
+  float: left;
+  margin-right: 270px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+@media screen and (max-width:360px){
+  .row img{
+    width: 350px;
+
+  }
+}

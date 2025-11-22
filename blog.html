@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Oyeniyan Victor">
+    <meta name="description" content="We are experts in total water management and water engineering services. This site will add value to you by providing top quality chemical products and engineering services at optimal cost through a well trained, well motivated, competent and customer-friendly process.">
+    <title>niyioyeniyan.com</title>
+    <link rel="stylesheet" href="blog.css" type="text/css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+  <script src="script.js"></script>
+  <section class="headercontact">
+    <header>
+      <div id="brand"><a href="project.html"><img src="images/niyi-logo2.png"></a></div>
+      <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="index.html">HOME</a>
+        <a href="blog.html">BLOG</a>
+        <a href="project.html">PROJECT</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+        </div>
+        <span class="not" style="font-size:30px;cursor:pointer;color:blue;" onclick="openNav()">&#9776;</span>
+      </header>
+    <section class="bag">
+    <div class="slideshow">
+      <div class="slideshow-item">
+        <img src="images/blog1.png">
+        <div class="slideshow-text">
+        </div>
+      </div>
+      <div class="slideshow-item">
+        <img src="images/blog2.png">
+        <div class="slideshow-text">
+        </div>
+      </div>
+      <div class="slideshow-item">
+        <img src="images/blog3.png">
+        <div class="slideshow-text">
+        </div>
+      </div>
+      <div class="slideshow-item">
+        <img src="images/blog4.png">
+        <div class="slideshow-text">
+        </div>
+      </div>
+    </div>
+    <div class="text-box">
+      <h1>BLOG</h1>
+     <p>We are experts in total water management and water engineering services. This site will add value to you by providing top quality chemical products and engineering services at optimal cost through a well trained, well motivated, competent and customer-friendly process.</p>
+</div>
+    </section>
+
+<hr>
+<section class="blog">
+  <h1>LET BE OF SERVICE TO YOU IN THE BEST POSSIBLE WAY BY PROVIDING</h1>
+  <div class="row">
+    <ul>
+    <div class="blog-col">
+      <li><h3>Fully functioning mechanical and electrical devices</h3></li>
+      <img src="images/mechanical1 .png">
+      <img src="images/electrical1.png">
+      <img src="images/mechanical2.png">
+      <img src="images/electrical2.png">
+    </div>
+    <hr>
+   
+    <div class="row">
+      <div class="blog-col">
+        <li><h3>Well-trained staff and properly kitted</h3></li>
+        <img src="images/trainers1.png">
+        <img src="images/trainers2.png">
+        <img src="images/trainers3.png">
+        <img src="images/trainers4.png">
+      </div>
+    </ul>
+  </section>
+  <hr>
+  <section class="content">
+    <h2>CALL +(234) 802 339 9552</h2>
+    <h4>UPDATES</h4>
+    <h2> OUR NEWS &amp; BLOG</h2>
+    <p>Stay informed, get updates and follow industry experts with what's new.</p>
+    <div class="container">
+      <div class="box">
+        <img src="images/drinkable.jpeg">
+        <a href="blog1.html"><h3>Not All Clear Water is Drinkable</h3></a>
+        <div class="visible-content">
+          <p>Physical properties of drinkable or potable water include the following
+            • Colourless (clear)...</p>
+        </div>
+
+        </div>
+        <a href="blog1.html"><button id="btn">Read More</button></a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="box">
+        <img src="images/enemy.jpeg">
+        <span><a href="blog1.html"><h3>“Water has no enemy”</h3></a></span>
+        <div class="visible-content">
+          <p>This means water is friendly and useful to all creatures.  Hence, biologist says water...</p>
+        </div>
+        <a href="blog1.html"><button id="btn">Read More</button></a>
+      </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script>
+      $(document).ready(function(){
+        $(".invisible-content").hide();
+        $(document).on('click',"#btn",function(){
+          var morelessButton=$(".invisible-content").is(":visible")?'Read More':'Read Less'
+          $(this).text(morelessButton)
+          $(this).parent(".box").find(".invisible-content").toggle();
+          $(this).parent(".box").find(".visible-content").toggle();
+        })
+      })
+    </script>
+
+    </section>
+    <hr>
+  
+    <Section class="cta">
+      <h3>Our Proposal</h3>
+      <p>GFW services limited proposed to be consultant to your company for all water projects.</p>
+      <button class="hero-btn"><a href="contact.html">CONTACT US</a></button>
+</Section>
+
+    <hr>
+    <section class="footer">
+      <div class="word2">
+      <h4> About Us</h4>
+      <p><address>Lagos Office: 38 Ajose Street, Maryland, Ikeja
+       Ogun Office: 10 Jude Idehen Street, Unity Estate Ofada Mowe Road
+       Ado Office: 35, Ajilosun, Opp. Anisulowo Hotel, Ado Ekiti
+       <br>Tel: 08023399552, 07063634176.	
+    </address></p>
+    copyright &copy; 2022 <a href="blog.html">Niyi Oyeniyan</a>. All Rights Reserved
+   </div>
+  
+    </section>
+     
+</body>
+</html>

@@ -1,0 +1,301 @@
+*{
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  font-family: "Open Sans", sans-serif;
+}
+.staff{
+  font-size: 24px;
+}
+.mission{
+  font-size: 24px;
+}
+.mad{
+  display: none;
+}
+.do{
+  display: none;
+}
+#brand img{
+  width: auto;
+  height: 68px;
+  float: left;
+}
+header{
+  height: 70px;
+  background: skyblue;
+}
+.sidenav{
+  float: right;
+  display: flex;
+  min-height: 90px;
+  align-items: center;
+}
+.sidenav a{
+  margin-left: 10px;
+  color: black;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 12px 20px;
+  margin-top: 20px;
+  margin-bottom: 50px;
+  border-radius: 4px;
+  transition: 0.25s linear;
+}
+.sidenav a:hover{
+  background-color: wheat;
+  color:red;
+  transform: scale(1.1);
+}
+.navigation-menu i{
+  margin-right: 6px;
+  font-size: 16px;
+}
+.not{
+  display: none;
+}
+.closebtn{
+  display: none;
+}
+.headerabout{
+  min-height: 930PX;
+  width: 100%;
+  background-position: center;
+  background-image: linear-gradient( rgba(56, 55, 55, 0.7),rgba(0, 0, 0, 0.7)),url(images/About\ Background.png);
+  background-size: cover;
+  position: relative;
+}
+.cta{
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(images/contact.jpg);
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+  padding: 100px 0;
+  background-color: skyblue;
+}
+.cta h3{
+  color: skyblue;
+  
+}
+.cta p{
+  color: #fff;
+  margin-bottom: 40px;
+  padding: 0;
+}
+.hero-btn{
+  border-radius: 20px;
+  border: 0;
+  background: yellow;
+  color: red;
+  padding: 12px 50px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.hero-btn:hover{
+  background-color: white;
+}
+.footer{
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+  background-color: skyblue;
+  background-size: cover;
+  min-height: 20vh;
+}
+.word2{
+  width: 90%;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+}
+.word2 h4{
+  font-size: 24px;
+}
+.text-box{
+  width: 90%;
+  position: absolute;
+  color: skyblue;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+}
+.text-box h1{
+  font-size: 62px;
+}
+.text-box P{
+  margin: 10px 0 40px;
+  font-size: 20px;
+}
+.col-1{
+  position: relative;
+}
+.col-1 h1{
+  font-size: 30px;
+}
+.col-1 p{
+  font-size: 24px;
+}
+.staff{
+  width: 100%;
+  text-align:justify;
+  padding-top: 5px;
+  background-color: skyblue;
+  background-size: cover;
+  min-height: 20vh;
+}
+.staff h3{
+  text-align: center;
+}
+.mission{
+  width: 100%;
+  text-align:center;
+  padding-top: 5px;
+  background-color: skyblue;
+  background-size: cover;
+  min-height: 10vh;
+}
+.commit{
+  text-align: left;
+
+}
+.commit h3{
+  text-align: center;
+}
+.bow{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+}
+.about2{
+  width: 100%;
+  margin: auto;
+  text-align: center;
+  padding-top: 100px;
+  background-color: skyblue;
+  background-size: cover;
+}
+@media screen and (max-width:925px){
+  .cta{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(images/contact.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    padding: 0;
+    margin: 0
+  }
+  .cta h3{
+    color: skyblue;
+    font-size: 19px;
+      
+  }
+  .cta p{
+    color: #fff;
+    margin-bottom: 40px;
+    padding: 0;
+    font-size: 17px;
+  }
+  .hero-btn{
+    border-radius: 20px;
+    border: 0;
+    background: yellow;
+    color: red;
+    padding: 5px 5px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+  }
+  .headerabout{
+    background-image: linear-gradient( rgba(56, 55, 55, 0.7),rgba(0, 0, 0, 0.7)),url(images/About\ Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 60vh;
+  }
+  .commit li{
+    font-size: 17px;
+  }
+  .commit h3{
+    font-size: 20px;
+  }
+  .commit p{
+    font-size: 18px;
+  }
+  .col-1 h1{
+    font-size: 24px;
+  }
+  .col-1 p{
+    font-size: 17px;
+  }
+  .col-2 img{
+    height: 400px;
+  }
+  .bow{
+    display: none;
+  }
+  .mad{
+    display: block;
+  }
+  .staff{
+    font-size: 18px;
+  }
+  .mission{
+    font-size: 18px;
+  }
+  .not{
+    display: block;
+  }
+  body {
+    font-family: "Lato", sans-serif;
+  }
+  
+  .sidenav {
+    display: none;
+    height: 100%;
+    width: 250px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    background-color: skyblue;
+    overflow-x: hidden;
+    padding-top: 60px;
+  }
+  
+  .sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    color: #818181;
+    font-size: 20px;
+    padding: 5px 20px;
+    margin-top: 2px;
+    margin-bottom: 25px;
+    border-radius: 4px;
+    display: block;
+  }
+  
+  .sidenav a:hover {
+    background-color: wheat;
+    color: red;
+  }
+  
+  .sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 36px;
+    margin-left: 50px;
+  }
+
+}
+#brand2 img{
+  width: auto;
+  height: 68px;
+  float: left;
+  margin-right: 270px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
